@@ -1,1 +1,1 @@
-# YOLOv5 in Haikesikang Hexagon Cup
+# YOLOv5 in 智能车/工创
